@@ -1,0 +1,116 @@
+
+/* إعدادات عامة لكل صفحات السيستم */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: "Cairo", sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  direction: rtl;
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Light Mode */
+:root {
+  color-scheme: light;
+
+  --bg-main: #f4f6f9;
+  --bg-card: #ffffff;
+  --bg-secondary: #f5f7fa;
+
+  --text-main: #17243a;
+  --text-secondary: #8491a5;
+
+  --border-color: #e8edf2;
+  --primary-color: #16a085;
+}
+
+/* Dark Mode */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-main: #111827;
+  --bg-card: #1f2937;
+  --bg-secondary: #283548;
+
+  --text-main: #f1f5f9;
+  --text-secondary: #a0aec0;
+
+  --border-color: #374151;
+  --primary-color: #20b99a;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+/* Print */
+@media print {
+  body {
+    background: white !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .detailsPage {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .invoiceCard {
+    display: block !important;
+    visibility: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}

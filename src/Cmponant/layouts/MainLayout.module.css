@@ -1,0 +1,157 @@
+
+.mainContent {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.layout {
+  display: flex;
+  flex: 1;
+  min-height: 100vh;
+  align-items: stretch;
+  background-color: #f4f6f9;
+}
+
+.sidebarWrapper {
+  width: 260px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: stretch;
+}
+
+.sidebarWrapper > * {
+  width: 100%;
+}
+
+.pageContent {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+}
+
+.pageContent h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #17243a;
+  margin-bottom: 10px;
+}
+
+.pageContent p {
+  font-size: 14px;
+  color: #8491a5;
+}
+
+/* زر القائمة - مخفي على الكمبيوتر */
+
+.menuButton {
+  display: none;
+}
+
+/* الطبقة الشفافة */
+
+.overlay {
+  display: none;
+}
+
+/* Tablet and Mobile */
+
+@media (max-width: 992px) {
+  .menuButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: fixed;
+    top: 18px;
+    right: 15px;
+    z-index: 3002;
+
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    border-radius: 9px;
+
+    background-color: #17243a;
+    color: #ffffff;
+    cursor: pointer;
+  }
+
+  .sidebarWrapper {
+    position: fixed;
+    top: 0;
+    right: 0;
+
+    width: 260px;
+    height: 100dvh;
+    z-index: 3001;
+
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+  }
+
+  .sidebarOpen {
+    transform: translateX(0);
+  }
+
+  .overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    background-color: rgba(0, 0, 0, 0.45);
+
+    z-index: 3000;
+  }
+
+  .layout {
+    min-height: calc(100vh - 90px);
+  }
+
+  .pageContent {
+    width: 100%;
+    padding: 24px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .pageContent {
+    padding: 16px 12px;
+  }
+
+  .menuButton {
+    top: 12px;
+    right: 10px;
+  }
+
+  .sidebarWrapper {
+    width: 270px;
+  }
+}
+
+@media print {
+  .menuButton,
+  .overlay,
+  .sidebarWrapper {
+    display: none !important;
+  }
+
+  .layout {
+    display: block;
+  }
+}

@@ -1,0 +1,599 @@
+
+.invoicePage {
+  width: 100%;
+  min-width: 0;
+}
+
+/* عنوان الصفحة */
+.pageHeader {
+  margin-bottom: 25px;
+}
+
+.pageHeader h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #17243a;
+  margin-bottom: 6px;
+}
+
+.pageHeader p {
+  font-size: 13px;
+  color: #8491a5;
+}
+
+/* كروت الفاتورة */
+.invoiceCard {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-width: 0;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e8edf2;
+  border-radius: 12px;
+  overflow: visible;
+}
+
+/* كارت بيانات الفاتورة الرئيسي */
+.mainInvoiceCard {
+  position: relative;
+  z-index: 30;
+  overflow: visible;
+}
+
+/* كارت بيانات العميل والسيارة */
+.customerInvoiceCard {
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 22px;
+  border-bottom: 1px solid #e8edf2;
+}
+
+.cardHeader h3 {
+  font-size: 16px;
+  font-weight: 800;
+  color: #17243a;
+}
+
+.cardHeader span {
+  background-color: #e8f4f2;
+  color: #2d8c83;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* شبكة الحقول */
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 25px;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+}
+
+.formGroup label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #526176;
+}
+
+.formGroup input,
+.formGroup select {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: 45px;
+  padding: 0 12px;
+  border: 1px solid #dce5ed;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #17243a;
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+  border-color: #2d8c83;
+  box-shadow: 0 0 0 3px rgba(45, 140, 131, 0.1);
+}
+
+.formGroup input:disabled,
+.formGroup select:disabled {
+  background-color: #f5f7fa;
+  cursor: not-allowed;
+}
+
+/* البحث عن العميل */
+.searchContainer {
+  position: relative;
+  z-index: 20;
+  width: 100%;
+  min-width: 0;
+}
+
+.suggestionList {
+  position: absolute;
+  top: calc(100% + 5px);
+  right: 0;
+  width: 100%;
+  max-height: 220px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  z-index: 100;
+}
+
+.suggestionItem {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  border: none;
+  border-bottom: 1px solid #f0f0f0;
+  background: white;
+  color: #17243a;
+  font-family: inherit;
+  text-align: right;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.suggestionItem:hover {
+  background: #f0f7f6;
+  color: #2d8c83;
+}
+
+.suggestionItem small {
+  color: #888;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.noResults {
+  padding: 14px;
+  color: #888;
+  font-size: 13px;
+}
+
+/* إضافة عربية */
+.addVehicleButton {
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 10px;
+  padding: 9px 14px;
+  border: 1px dashed #2d8c83;
+  border-radius: 8px;
+  background: #f0f7f6;
+  color: #2d8c83;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.addVehicleButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.vehicleForm {
+  position: relative;
+  z-index: 5;
+  margin: 0 25px 25px;
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.vehicleForm h3 {
+  margin-bottom: 8px;
+}
+
+.vehicleForm p {
+  margin-bottom: 15px;
+  color: #64748b;
+}
+
+.vehicleForm form {
+  display: grid;
+  gap: 15px;
+}
+
+.vehicleError {
+  color: #d33b3b !important;
+  font-size: 13px;
+}
+
+.vehicleActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.vehicleActions button {
+  min-height: 42px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2d8c83;
+  color: white;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.vehicleActions button:last-child {
+  background: #e5e7eb;
+  color: #17243a;
+}
+
+/* أخطاء الوزن والسعر */
+.weightError {
+  color: #d33b3b;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* رسالة نجاح أو خطأ */
+.invoiceSuccess {
+  color: #168653;
+  background: #e8f7f0;
+  border: 1px solid #b8e8d0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* أزرار الفاتورة */
+.invoiceActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e8edf2;
+  border-radius: 12px;
+}
+
+.invoiceActions button {
+  min-width: 145px;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.invoiceActions button:hover {
+  box-shadow: 0 4px 12px rgba(23, 36, 58, 0.08);
+}
+
+.invoiceActions button:active {
+  transform: scale(0.98);
+}
+
+.saveButton {
+  background-color: #2d8c83;
+  color: #ffffff;
+}
+
+.saveButton:hover {
+  background-color: #26796f;
+}
+
+.previewButton {
+  background-color: #ffffff;
+  color: #17243a;
+  border-color: #dce5ed !important;
+}
+
+.previewButton:hover {
+  background-color: #f5f7fa;
+}
+
+.cancelButton {
+  background-color: #fff1f1;
+  color: #d64545;
+}
+
+.cancelButton:hover {
+  background-color: #ffe3e3;
+}
+
+/* القوائم المخصصة */
+.selectWrapper {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.mainInvoiceCard .selectWrapper {
+  z-index: 31;
+}
+
+.selectButton {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid #e1e6ed;
+  border-radius: 8px;
+  background: #fff;
+  color: #17243a;
+  font-family: inherit;
+  font-size: 13px;
+  text-align: right;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.selectButton:focus {
+  outline: none;
+  border-color: #2d8c83;
+  box-shadow: 0 0 0 2px rgba(45, 140, 131, 0.12);
+}
+
+.selectPlaceholder {
+  color: #8491a5;
+}
+
+.selectArrow {
+  flex-shrink: 0;
+  font-size: 10px;
+  color: #8491a5;
+  transition: transform 0.2s ease;
+}
+
+.selectArrowOpen {
+  transform: rotate(180deg);
+}
+
+.selectDisabled {
+  background: #f2f4f7;
+  color: #a0aaba;
+  cursor: not-allowed;
+}
+
+.selectDropdown {
+  position: absolute;
+  top: calc(100% + 5px);
+  right: 0;
+  width: 100%;
+  max-height: 180px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #fff;
+  border: 1px solid #e1e6ed;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(23, 36, 58, 0.14);
+  z-index: 100;
+}
+
+/* قائمة الاختيار داخل كارت الفاتورة تفتح لأعلى */
+.mainInvoiceCard .selectDropdown {
+  top: auto;
+  bottom: calc(100% + 5px);
+  right: 0;
+  z-index: 32;
+}
+
+.selectOption {
+  display: block;
+  width: 100%;
+  padding: 11px 12px;
+  border: none;
+  border-bottom: 1px solid #f0f2f5;
+  background: #fff;
+  color: #17243a;
+  font-family: inherit;
+  font-size: 13px;
+  text-align: right;
+  cursor: pointer;
+}
+
+.selectOption:last-child {
+  border-bottom: none;
+}
+
+.selectOption:hover,
+.selectedOption {
+  background: #e8f4f2;
+  color: #2d8c83;
+}
+
+.selectEmpty {
+  padding: 12px;
+  margin: 0;
+  color: #8491a5;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* التابلت */
+@media (max-width: 992px) {
+  .formGrid {
+    gap: 18px;
+    padding: 22px;
+  }
+
+  .cardHeader {
+    padding: 20px;
+  }
+
+  .vehicleForm {
+    margin: 0 22px 22px;
+  }
+}
+
+/* الموبايل */
+@media (max-width: 600px) {
+  .pageHeader {
+    margin-bottom: 18px;
+  }
+
+  .pageHeader h2 {
+    font-size: 19px;
+  }
+
+  .pageHeader p {
+    font-size: 12px;
+  }
+
+  .invoiceCard {
+    margin-bottom: 15px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .cardHeader {
+    padding: 15px;
+    gap: 8px;
+  }
+
+  .cardHeader h3 {
+    font-size: 14px;
+  }
+
+  .cardHeader span {
+    padding: 5px 8px;
+    font-size: 10px;
+  }
+
+  .formGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 17px;
+    padding: 15px;
+  }
+
+  .formGroup {
+    gap: 8px;
+  }
+
+  .formGroup label {
+    font-size: 12px;
+  }
+
+  .formGroup input,
+  .formGroup select {
+    height: 44px;
+    font-size: 12px;
+  }
+
+  .formGroup select {
+    padding-right: 8px;
+    padding-left: 8px;
+  }
+
+  .suggestionItem {
+    padding: 11px;
+    font-size: 12px;
+  }
+
+  .suggestionItem small {
+    font-size: 10px;
+  }
+
+  .addVehicleButton {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .vehicleForm {
+    margin: 0 15px 17px;
+    padding: 15px;
+  }
+
+  .vehicleForm h3 {
+    font-size: 15px;
+  }
+
+  .vehicleForm p {
+    font-size: 12px;
+  }
+
+  .vehicleActions {
+    flex-direction: column;
+  }
+
+  .vehicleActions button {
+    width: 100%;
+  }
+
+  .invoiceActions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 18px;
+    padding: 15px;
+  }
+
+  .invoiceActions button {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .weightError {
+    font-size: 12px;
+  }
+
+  .invoiceSuccess {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .selectButton {
+    min-height: 42px;
+    font-size: 12px;
+  }
+
+  .selectDropdown {
+    max-height: 160px;
+  }
+
+  .selectOption {
+    padding: 10px;
+    font-size: 12px;
+  }
+}

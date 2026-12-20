@@ -1,0 +1,404 @@
+
+.customersPage {
+  width: 100%;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.pageHeader h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #17243a;
+  margin-bottom: 6px;
+}
+
+.pageHeader p {
+  font-size: 13px;
+  color: #8491a5;
+}
+
+.addButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  height: 44px;
+  padding: 0 18px;
+
+  border: none;
+  border-radius: 8px;
+
+  background-color: #2d8c83;
+  color: #ffffff;
+
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+
+  transition: 0.2s;
+}
+
+.addButton:hover {
+  background-color: #26796f;
+}
+
+.summaryCard {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  width: 260px;
+  padding: 20px;
+
+  background-color: #ffffff;
+  border: 1px solid #e8edf2;
+  border-radius: 12px;
+
+  margin-bottom: 25px;
+}
+
+.summaryIcon {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+  background-color: #e8f4f2;
+  color: #2d8c83;
+}
+
+.summaryCard p {
+  font-size: 12px;
+  color: #8491a5;
+  margin-bottom: 5px;
+}
+
+.summaryCard h3 {
+  font-size: 23px;
+  color: #17243a;
+  font-weight: 800;
+}
+
+.customersCard {
+  background-color: #ffffff;
+  border: 1px solid #e8edf2;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  width: 350px;
+  max-width: 100%;
+  height: 44px;
+
+  padding: 0 13px;
+
+  background-color: #f8fafc;
+  border: 1px solid #e8edf2;
+  border-radius: 8px;
+
+  color:#222;
+}
+
+.searchBox input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #222;
+
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+}
+
+.emptyState {
+  min-height: 220px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: #a0aaba;
+  text-align: center;
+}
+
+.emptyState h3 {
+  color: #526176;
+  font-size: 15px;
+  margin: 12px 0 5px;
+}
+
+.emptyState p {
+  font-size: 12px;
+}
+
+
+/* Customers Table */
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 22px;
+}
+
+.customersTable {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.customersTable th {
+  background-color: #f8fafc;
+  color: #8491a5;
+  font-size: 12px;
+  text-align: right;
+  padding: 15px;
+}
+
+.customersTable td {
+  padding: 16px 15px;
+  border-bottom: 1px solid #edf1f5;
+  color: #526176;
+  font-size: 13px;
+}
+
+.deleteButton {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 7px;
+  background: #fff1f1;
+  color: #d64545;
+}
+
+/* Modal */
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+  background: rgba(23, 36, 58, 0.45);
+}
+
+.modal {
+  width: 100%;
+  max-width: 550px;
+
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12);
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 22px;
+  border-bottom: 1px solid #e8edf2;
+}
+
+.modalHeader h3 {
+  font-size: 17px;
+  color: #17243a;
+  font-weight: 800;
+}
+
+.modalHeader p {
+  font-size: 12px;
+  color: #8491a5;
+  margin-top: 5px;
+}
+
+.closeButton {
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 7px;
+  background: #f5f7fa;
+  color: #526176;
+}
+
+.modalBody {
+  padding: 22px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formGroup label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #526176;
+}
+
+.formGroup input,
+.formGroup textarea {
+  width: 100%;
+  padding: 11px 12px;
+
+  border: 1px solid #dce5ed;
+  border-radius: 8px;
+  outline: none;
+
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+  border-color: #2d8c83;
+}
+
+.formGroup textarea {
+  resize: vertical;
+}
+
+.modalActions {
+  display: flex;
+  gap: 10px;
+  padding: 18px 22px;
+  border-top: 1px solid #e8edf2;
+}
+
+.cancelButton {
+  min-width: 100px;
+  padding: 0 18px;
+
+  border: 1px solid #dce5ed;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #526176;
+
+  font-family: "Cairo", sans-serif;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .modalBody {
+    grid-template-columns: 1fr;
+  }
+
+  .pageHeader {
+    flex-wrap: wrap;
+  }
+}
+
+
+
+.paperTypesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px;
+  background: #f4f6f9;
+  border-radius: 9px;
+}
+
+.paperTypeOption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  background: white;
+  border: 1px solid #e0e5ec;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.paperTypeOption input {
+  accent-color: #2d8c83;
+  width: 16px;
+  height: 16px;
+}
+
+
+.notification {
+  position: fixed;
+  top: 25px;
+  right: 50%;
+  transform: translateX(50%);
+  min-width: 300px;
+  max-width: 90%;
+  padding: 15px 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  z-index: 1000;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+  animation: notificationShow 0.3s ease;
+}
+
+.successNotification {
+  background: #e8f7f0;
+  color: #168653;
+  border: 1px solid #b8e8d0;
+}
+
+.errorNotification {
+  background: #fff0f0;
+  color: #d33b3b;
+  border: 1px solid #f3caca;
+}
+
+.notification button {
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  color: inherit;
+  cursor: pointer;
+}
+
+@keyframes notificationShow {
+  from {
+    opacity: 0;
+    transform: translate(50%, -15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(50%, 0);
+  }
+}

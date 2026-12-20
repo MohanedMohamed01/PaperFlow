@@ -1,0 +1,265 @@
+
+.invoicesPage {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+  padding: 25px;
+  direction: rtl;
+  box-sizing: border-box;
+}
+
+/* عنوان الصفحة */
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  width: 100%;
+  min-width: 0;
+}
+
+.headerText {
+  min-width: 0;
+}
+
+.pageHeader h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #17243a;
+  margin-bottom: 8px;
+}
+
+.pageHeader p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* عدد الفواتير */
+.invoiceCount {
+  flex-shrink: 0;
+  padding: 12px 18px;
+  background: #e8f7f0;
+  color: #168653;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* كارت البحث */
+.searchCard {
+  width: 100%;
+  min-width: 0;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e8edf3;
+  box-shadow: 0 4px 15px rgba(23, 36, 58, 0.04);
+  box-sizing: border-box;
+}
+
+.searchCard input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  padding: 0 16px;
+  border: 1px solid #dce3eb;
+  border-radius: 9px;
+  outline: none;
+  background: #f8fafc;
+  color: #17243a;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: 0.2s;
+}
+
+.searchCard input:focus {
+  border-color: #2d8c83;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(45, 140, 131, 0.1);
+}
+
+/* كارت الجدول */
+.tableCard {
+  width: 100%;
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #e8edf3;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(23, 36, 58, 0.04);
+  overflow: hidden;
+}
+
+.tableWrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tableWrapper table {
+  width: 100%;
+  min-width: 1000px;
+  border-collapse: collapse;
+  text-align: right;
+}
+
+.tableWrapper thead {
+  background: #f8fafc;
+}
+
+.tableWrapper th {
+  padding: 17px 15px;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.tableWrapper td {
+  padding: 16px 15px;
+  color: #334155;
+  font-size: 13px;
+  border-bottom: 1px solid #f0f3f7;
+  white-space: nowrap;
+}
+
+.tableWrapper tbody tr {
+  transition: background 0.2s;
+}
+
+.tableWrapper tbody tr:hover {
+  background: #f8fafc;
+}
+
+.tableWrapper tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* رقم الفاتورة */
+.invoiceNumberButton {
+  border: none;
+  background: transparent;
+  color: #27845b;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.invoiceNumberButton:hover {
+  color: #17243a;
+  text-decoration: underline;
+}
+
+/* إجمالي الفاتورة */
+.totalAmount {
+  color: #168653 !important;
+  font-weight: 700;
+}
+
+/* حالة عدم وجود فواتير */
+.emptyState {
+  text-align: center !important;
+  padding: 40px 20px !important;
+  color: #94a3b8 !important;
+  font-size: 14px !important;
+}
+
+/* التابلت */
+@media (max-width: 992px) {
+  .invoicesPage {
+    padding: 22px;
+    gap: 20px;
+  }
+
+  .pageHeader h2 {
+    font-size: 22px;
+  }
+
+  .searchCard {
+    padding: 17px;
+  }
+
+  .tableWrapper th,
+  .tableWrapper td {
+    padding: 14px 12px;
+  }
+}
+
+/* الموبايل */
+@media (max-width: 600px) {
+  .invoicesPage {
+    padding: 16px 12px;
+    gap: 16px;
+  }
+
+  .pageHeader {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .pageHeader h2 {
+    font-size: 19px;
+    margin-bottom: 5px;
+  }
+
+  .pageHeader p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .invoiceCount {
+    width: fit-content;
+    max-width: 100%;
+    padding: 9px 13px;
+    font-size: 12px;
+    box-sizing: border-box;
+  }
+
+  .searchCard {
+    padding: 12px;
+    border-radius: 10px;
+  }
+
+  .searchCard input {
+    height: 43px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .tableCard {
+    border-radius: 10px;
+  }
+
+  .tableWrapper table {
+    min-width: 900px;
+  }
+
+  .tableWrapper th {
+    padding: 13px 10px;
+    font-size: 11px;
+  }
+
+  .tableWrapper td {
+    padding: 13px 10px;
+    font-size: 11px;
+  }
+
+  .invoiceNumberButton {
+    font-size: 11px;
+  }
+
+  .emptyState {
+    padding: 30px 12px !important;
+    font-size: 12px !important;
+  }
+}

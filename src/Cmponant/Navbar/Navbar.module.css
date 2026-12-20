@@ -1,0 +1,429 @@
+
+.navbar {
+  width: 100%;
+  min-height: 90px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8edf2;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 20px 30px;
+  gap: 20px;
+  min-width: 0;
+}
+
+.pageInfo {
+  flex-shrink: 0;
+}
+
+.pageInfo h1 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #17243a;
+  margin-bottom: 5px;
+}
+
+.pageInfo p {
+  font-size: 13px;
+  color: #8491a5;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+}
+
+.searchContainer {
+  position: relative;
+  min-width: 0;
+}
+
+.searchBox {
+  width: 260px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 0 14px;
+  background-color: #f5f7fa;
+  border: 1px solid #e8edf2;
+  border-radius: 8px;
+
+  color: #8491a5;
+}
+
+.searchBox input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+  color: #17243a;
+}
+
+.searchBox input::placeholder {
+  color: #a0aaba;
+}
+
+.notificationContainer {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.notification {
+  position: relative;
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #f5f7fa;
+  border: 1px solid #e8edf2;
+  border-radius: 8px;
+
+  color: #17243a;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.notification:hover {
+  background-color: #e8f4f2;
+  color: #16a085;
+}
+
+.notificationBadge {
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #e74c3c;
+  color: white;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.notificationDropdown {
+  position: absolute;
+  top: 52px;
+  left: 0;
+  width: 290px;
+  max-width: calc(100vw - 24px);
+
+  background-color: #ffffff;
+  border: 1px solid #e8edf2;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(23, 36, 58, 0.12);
+  z-index: 2000;
+  overflow: hidden;
+}
+
+.notificationDropdown h3 {
+  padding: 15px;
+  font-size: 15px;
+  color: #17243a;
+  border-bottom: 1px solid #e8edf2;
+}
+
+.notificationItem {
+  padding: 13px 15px;
+  font-size: 12px;
+  color: #596579;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.noNotifications {
+  padding: 20px 15px;
+  text-align: center;
+  font-size: 13px;
+  color: #8491a5;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.userIcon {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #e8f4f2;
+  color: #2d8c83;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.userDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.userInfo h3 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #17243a;
+}
+
+.userInfo span {
+  font-size: 11px;
+  color: #8491a5;
+}
+
+.logoutButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 42px;
+  padding: 0 14px;
+
+  border: 1px solid #f0dada;
+  border-radius: 9px;
+  background: #fff5f5;
+  color: #c0392b;
+
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+  flex-shrink: 0;
+}
+
+.logoutButton:hover {
+  background: #ffe5e5;
+  transform: translateY(-1px);
+}
+
+/* Search Results */
+
+.searchResults {
+  position: absolute;
+  top: 52px;
+  right: 0;
+  width: 320px;
+  max-width: calc(100vw - 24px);
+  max-height: 380px;
+
+  display: flex;
+  flex-direction: column;
+
+  background-color: #ffffff;
+  border: 1px solid #e8edf2;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(23, 36, 58, 0.12);
+
+  overflow-y: auto;
+  z-index: 2000;
+}
+
+.searchResult {
+  width: 100%;
+  min-height: 65px;
+  padding: 12px 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  border: none;
+  border-bottom: 1px solid #f0f2f5;
+  background-color: #ffffff;
+
+  text-align: right;
+  font-family: "Cairo", sans-serif;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.searchResult:last-child {
+  border-bottom: none;
+}
+
+.searchResult:hover {
+  background-color: #f5f8fa;
+}
+
+.searchResult div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.searchResult strong {
+  font-size: 13px;
+  font-weight: 700;
+  color: #17243a;
+}
+
+.searchResult span {
+  font-size: 11px;
+  color: #8491a5;
+}
+
+.searchResult small {
+  flex-shrink: 0;
+  padding: 4px 9px;
+  background-color: #e8f4f2;
+  color: #2d8c83;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.noResults {
+  padding: 20px;
+  text-align: center;
+  font-size: 13px;
+  color: #8491a5;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .navbar {
+    min-height: 85px;
+    padding: 15px 20px 15px 15px;
+    gap: 12px;
+  }
+
+  .pageInfo {
+    margin-right: 48px;
+  }
+
+  .pageInfo h1 {
+    font-size: 19px;
+  }
+
+  .pageInfo p {
+    font-size: 11px;
+  }
+
+  .actions {
+    gap: 12px;
+  }
+
+  .searchBox {
+    width: 210px;
+  }
+
+  .logoutButton {
+    padding: 0 10px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .navbar {
+    min-height: auto;
+    padding: 12px 10px;
+    padding-top: 65px;
+
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .pageInfo {
+    margin-right: 48px;
+  }
+
+  .pageInfo h1 {
+    font-size: 18px;
+    margin-bottom: 2px;
+  }
+
+  .pageInfo p {
+    font-size: 11px;
+  }
+
+  .actions {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .searchContainer {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .searchBox {
+    width: 100%;
+    height: 40px;
+    padding: 0 10px;
+    gap: 6px;
+  }
+
+  .searchBox input {
+    font-size: 11px;
+  }
+
+  .notification {
+    width: 40px;
+    height: 40px;
+  }
+
+  .userInfo {
+    gap: 0;
+  }
+
+  .userIcon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .userDetails {
+    display: none;
+  }
+
+  .logoutButton {
+    width: 40px;
+    min-height: 40px;
+    padding: 0;
+  }
+
+  .logoutButton span {
+    display: none;
+  }
+
+  .searchResults {
+    width: min(320px, calc(100vw - 24px));
+    right: auto;
+    left: 0;
+  }
+
+  .notificationDropdown {
+    left: 0;
+    right: auto;
+  }
+}

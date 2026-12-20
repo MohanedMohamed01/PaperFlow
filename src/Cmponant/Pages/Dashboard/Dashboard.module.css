@@ -1,0 +1,374 @@
+
+.dashboard {
+  width: 100%;
+  min-width: 0;
+}
+
+/* عنوان الصفحة */
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.heading h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #17243a;
+  margin-bottom: 6px;
+}
+
+.heading p {
+  font-size: 13px;
+  color: #8491a5;
+}
+
+/* كروت الإحصائيات */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.statCard {
+  min-width: 0;
+  background-color: #ffffff;
+  border: 1px solid #e8edf2;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.statTitle {
+  font-size: 13px;
+  color: #8491a5;
+  margin-bottom: 12px;
+}
+
+.statValue {
+  font-size: 26px;
+  font-weight: 800;
+  color: #17243a;
+  direction: ltr;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.statIcon {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.blue {
+  background-color: #eaf1ff;
+  color: #4778d9;
+}
+
+.green {
+  background-color: #e8f4f2;
+  color: #2d8c83;
+}
+
+.orange {
+  background-color: #fff2e5;
+  color: #e69a42;
+}
+
+.purple {
+  background-color: #f1eaff;
+  color: #8b65d6;
+}
+
+.description {
+  font-size: 12px;
+  color: #a0aaba;
+  margin-top: 18px;
+}
+
+/* ملخص حركة اليوم */
+.todaySection {
+  margin: 25px 0;
+}
+
+.todayTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: #17243a;
+  margin-bottom: 15px;
+}
+
+.todayGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.todayCard {
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 3px 10px rgba(23, 36, 58, 0.04);
+}
+
+.todayCard span {
+  color: #8491a5;
+  font-size: 14px;
+}
+
+.todayCard strong {
+  color: #16a085;
+  font-size: 24px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+/* آخر الفواتير */
+.recentSection {
+  margin-top: 30px;
+  background-color: #ffffff;
+  border: 1px solid #e8edf2;
+  border-radius: 12px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 22px;
+  border-bottom: 1px solid #e8edf2;
+}
+
+.sectionHeader h3 {
+  font-size: 16px;
+  font-weight: 800;
+  color: #17243a;
+  margin-bottom: 5px;
+}
+
+.sectionHeader p {
+  font-size: 12px;
+  color: #8491a5;
+}
+
+.viewAll {
+  padding: 9px 16px;
+  border: 1px solid #dce5ed;
+  border-radius: 7px;
+  background-color: #ffffff;
+  color: #2d8c83;
+  font-family: "Cairo", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.viewAll:hover {
+  background-color: #e8f4f2;
+}
+
+/* الجدول */
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.invoiceTable {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.invoiceTable th {
+  background-color: #f8fafc;
+  color: #8491a5;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: right;
+  padding: 15px 20px;
+}
+
+.invoiceTable td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #edf1f5;
+  font-size: 12px;
+  color: #526176;
+}
+
+.invoiceTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.invoiceTable tbody tr:hover {
+  background-color: #fafcfe;
+}
+
+.invoiceNumber {
+  color: #2d8c83 !important;
+  font-weight: 700;
+  direction: ltr;
+  text-align: right;
+}
+
+.invoiceTotal {
+  color: #17243a !important;
+  font-weight: 700;
+}
+
+.invoiceRow {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.invoiceRow:hover {
+  background-color: #e8f4f2 !important;
+}
+
+.emptyMessage {
+  text-align: center;
+  padding: 30px 15px !important;
+  color: #8491a5 !important;
+  font-size: 14px !important;
+}
+
+/* التابلت */
+@media (max-width: 1200px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* الشاشات المتوسطة */
+@media (max-width: 900px) {
+  .todayGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .todayCard:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* الموبايل */
+@media (max-width: 600px) {
+  .heading {
+    margin-bottom: 18px;
+  }
+
+  .heading h2 {
+    font-size: 19px;
+  }
+
+  .heading p {
+    font-size: 12px;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .statCard {
+    padding: 17px;
+  }
+
+  .statValue {
+    font-size: 23px;
+  }
+
+  .statIcon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .description {
+    margin-top: 12px;
+  }
+
+  .todaySection {
+    margin: 22px 0;
+  }
+
+  .todayTitle {
+    font-size: 16px;
+  }
+
+  .todayGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .todayCard:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+
+  .todayCard {
+    padding: 16px;
+    gap: 8px;
+  }
+
+  .todayCard span {
+    font-size: 12px;
+  }
+
+  .todayCard strong {
+    font-size: 21px;
+  }
+
+  .recentSection {
+    margin-top: 22px;
+  }
+
+  .sectionHeader {
+    padding: 15px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .sectionHeader h3 {
+    font-size: 15px;
+  }
+
+  .sectionHeader p {
+    font-size: 11px;
+  }
+
+  .viewAll {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .invoiceTable {
+    min-width: 700px;
+  }
+
+  .invoiceTable th,
+  .invoiceTable td {
+    padding: 13px 14px;
+    font-size: 11px;
+  }
+}

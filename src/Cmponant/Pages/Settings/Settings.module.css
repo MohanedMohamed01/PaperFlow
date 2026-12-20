@@ -1,0 +1,196 @@
+
+.settingsPage {
+  direction: rtl;
+  width: 100%;
+  animation: fadeIn 0.3s ease;
+}
+
+.heading {
+  margin-bottom: 28px;
+}
+
+.heading h2 {
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--text-primary, #111c2e);
+  margin-bottom: 8px;
+}
+
+.heading p {
+  color: var(--text-secondary, #7b8493);
+  font-size: 14px;
+}
+
+.settingsCard {
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--border-color, #e8ebf0);
+  border-radius: 14px;
+  padding: 26px;
+  max-width: 900px;
+  box-shadow: 0 4px 15px rgba(17, 28, 46, 0.04);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 22px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid var(--border-color, #e8ebf0);
+}
+
+.headerIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(214, 173, 96, 0.15);
+  color: #b78d42;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardHeader h3 {
+  color: var(--text-primary, #111c2e);
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.cardHeader p {
+  color: var(--text-secondary, #7b8493);
+  font-size: 13px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formGroup label {
+  color: var(--text-primary, #111c2e);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--border-color, #e1e5eb);
+  border-radius: 9px;
+  color: #b78d42;
+  transition: 0.2s ease;
+}
+
+.inputWrapper:focus-within {
+  border-color: #d6ad60;
+  box-shadow: 0 0 0 3px rgba(214, 173, 96, 0.12);
+}
+
+.inputWrapper input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-primary, #111c2e);
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.inputWrapper input::placeholder {
+  color: #a0a7b2;
+}
+
+.formActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border-color, #e8ebf0);
+}
+
+.formActions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 20px;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.formActions button:first-child {
+  background: var(--page-bg, #f3f5f8);
+  color: var(--text-primary, #111c2e);
+}
+
+.formActions button:first-child:hover {
+  background: #e5e8ed;
+}
+
+.formActions button:last-child {
+  background: #111c2e;
+  color: #ffffff;
+}
+
+.formActions button:last-child:hover {
+  background: #1e304d;
+  transform: translateY(-2px);
+}
+
+.successMessage {
+  margin-top: 18px;
+  padding: 12px 15px;
+  background: #e9f7ef;
+  color: #218653;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 650px) {
+  .settingsCard {
+    padding: 18px;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .formActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .formActions button {
+    width: 100%;
+  }
+}
