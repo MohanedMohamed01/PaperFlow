@@ -4,6 +4,14 @@ import { useData } from "../../context/context";
 
 const AuthContext = createContext(null);
 
+const demoCompanyUser = {
+  id: "demo-company",
+  username: "company",
+  password: "demo123",
+  name: "شركة تجريبية",
+  role: "company",
+};
+
 const adminUser = {
   id: "admin",
   username: "admin",
@@ -31,6 +39,27 @@ export function AuthProvider({ children }) {
         username: adminUser.username,
         name: adminUser.name,
         role: adminUser.role,
+      };
+
+      setUser(loggedUser);
+      localStorage.setItem(
+        "paperflow_user",
+        JSON.stringify(loggedUser)
+      );
+
+      return { success: true, user: loggedUser };
+    }
+
+    // تسجيل دخول الشركة التجريبية
+    if (
+      username.trim().toLowerCase() === demoCompanyUser.username &&
+      password.trim() === demoCompanyUser.password
+    ) {
+      const loggedUser = {
+        id: demoCompanyUser.id,
+        username: demoCompanyUser.username,
+        name: demoCompanyUser.name,
+        role: demoCompanyUser.role,
       };
 
       setUser(loggedUser);

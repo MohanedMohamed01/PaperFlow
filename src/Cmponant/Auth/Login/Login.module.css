@@ -173,3 +173,24 @@
     font-size: 21px;
   }
 }
+
+.demoButton {
+  width: 100%;
+  height: 50px;
+  margin-top: 14px;
+  border: 1px solid #d6ad60;
+  border-radius: 9px;
+  background: #fffaf0;
+  color: #111c2e;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.demoButton:hover {
+  background: #d6ad60;
+  color: #ffffff;
+  transform: translateY(-2px);
+}

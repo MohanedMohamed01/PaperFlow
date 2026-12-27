@@ -23,6 +23,16 @@ function Login() {
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
 
+  const loginAsDemoCompany = () => {
+    setError("");
+    const result = login("company", "demo123");
+    if (!result.success) {
+      setError(result.message);
+      return;
+    }
+    navigate("/");
+  };
+
   const handleSubmit = (e) => {
     e.preventDefault();
 
@@ -118,6 +128,14 @@ function Login() {
           </button>
 
         </form>
+
+        <button
+          type="button"
+          className={styles.demoButton}
+          onClick={loginAsDemoCompany}
+        >
+          الدخول كشركة للتجربة
+        </button>
 
         <div className={styles.footer}>
           <span>PaperFlow System</span>
